@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Principal</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef0f0;
+    min-height: 100vh;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .sidebar {
+    width: 280px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  /* ---------- Perfil ---------- */
+  .profile-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f7f1ea;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 22px;
+  }
+
+  .avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #6b3e28;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .profile-name {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #222;
+  }
+
+  .profile-role {
+    font-size: 12px;
+    color: #999;
+    margin-top: 2px;
+  }
+
+  /* ---------- Sección menú ---------- */
+  .menu-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #999;
+    padding: 0 10px;
+    margin-bottom: 10px;
+  }
+
+  .menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.15s ease;
+  }
+
+  .menu-item:hover {
+    background: #f5f2ef;
+  }
+
+  .menu-item .icon {
+    width: 18px;
+    text-align: center;
+    font-size: 15px;
+    color: #8a6a4c;
+    flex-shrink: 0;
+  }
+
+  .menu-item.active {
+    background: #6b3e28;
+    color: #fff;
+    font-weight: 700;
+  }
+
+  .menu-item.active .icon {
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+
+  <!-- Perfil -->
+  <div class="profile-box">
+    <div class="avatar">JR</div>
+    <div>
+      <div class="profile-name">Juan Rodríguez</div>
+      <div class="profile-role">Trabajador</div>
+    </div>
+  </div>
+
+  <!-- Menú principal -->
+  <div class="menu-label">MENÚ PRINCIPAL</div>
+  <div class="menu-list">
+    <a class="menu-item" href="#">
+      <span class="icon">🏠</span> Mi resumen
+    </a>
+    <a class="menu-item" href="#">
+      <span class="icon">🔍</span> Buscar ofertas
+    </a>
+    <a class="menu-item" href="#">
+      <span class="icon">📋</span> Mis postulaciones
+    </a>
+    <a class="menu-item" href="#">
+      <span class="icon">📦</span> Mis recolecciones
+    </a>
+    <a class="menu-item" href="#">
+      <span class="icon">💲</span> Mis pagos
+    </a>
+    <a class="menu-item active" href="#">
+      <span class="icon">💬</span> Mensajes
+    </a>
+    <a class="menu-item" href="#">
+      <span class="icon">🔔</span> Notificaciones
+    </a>
+    <a class="menu-item" href="#">
+      <span class="icon">👤</span> Mi perfil
+    </a>
+    <a class="menu-item" href="#">
+      <span class="icon">👤</span> Cerrar sesion
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
